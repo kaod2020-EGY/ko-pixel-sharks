@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مجلس الشاركس | مصر ضد العالم — KO Pixel</title>
+<meta name="description" content="اعرض مشروعك قدام شاركس مصر والعالم، شوف مين هيزايد عليك، واتفاوض على الصفقة. محاكاة تعليمية، وأفضل بيتش كل شهر ياخد جلسة مراجعة مجانية مع KO Pixel.">
+<link rel="icon" href="board.jpg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="KO Pixel">
+<meta property="og:title" content="مشروعك قدام شاركس مصر والعالم… مين هيزايد عليك؟">
+<meta property="og:description" content="اعرض مشروعك، اتفاوض على الصفقة، وشوف تقييمك. محاكاة تعليمية بأسلوب الشاركس، ليست عروض استثمار حقيقية.">
+<meta property="og:image" content="board.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:'RubikSite';src:url('https://cdn.jsdelivr.net/fontsource/fonts/rubik@latest/arabic-400-normal.woff2') format('woff2');font-weight:400;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:'RubikSite';src:url('https://cdn.jsdelivr.net/fontsource/fonts/rubik@latest/arabic-700-normal.woff2') format('woff2');font-weight:700;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:'RubikSite';src:url('https://cdn.jsdelivr.net/fontsource/fonts/rubik@latest/arabic-800-normal.woff2') format('woff2');font-weight:800 900;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:'RubikSite';src:url('https://cdn.jsdelivr.net/fontsource/fonts/rubik@latest/latin-400-normal.woff2') format('woff2');font-weight:400;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+20A0-20BF}
+@font-face{font-family:'RubikSite';src:url('https://cdn.jsdelivr.net/fontsource/fonts/rubik@latest/latin-700-normal.woff2') format('woff2');font-weight:700;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+20A0-20BF}
+@font-face{font-family:'RubikSite';src:url('https://cdn.jsdelivr.net/fontsource/fonts/rubik@latest/latin-800-normal.woff2') format('woff2');font-weight:800 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+20A0-20BF}
+
+
+:root{--purple:#2a0a4a;--purple2:#4b1478;--pink:#e91e8c;--orange:#f59e0b;--ink:#241433;--muted:#6b5b7d;--bg:#faf7fc;--card:#fff;--line:#e9def2;--good:#12805c;--warn:#b45309;--bad:#b42318;--radius:18px}
+*{box-sizing:border-box}body{margin:0;font-family:'RubikSite',system-ui,-apple-system,'Segoe UI',Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7}
+.wrap{max-width:880px;margin:0 auto;padding:20px 16px 60px}
+.hero{background:linear-gradient(135deg,var(--purple),var(--purple2));color:#fff;border-radius:24px;padding:28px 22px;text-align:center;overflow:hidden}
+.hero img{width:100%;border-radius:16px;margin:14px 0}
+.hero h1{margin:0;font-size:clamp(26px,5vw,40px);line-height:1.3}
+.hero p{opacity:.92;margin:10px auto;max-width:640px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:14px}
+.chip{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);padding:4px 12px;border-radius:999px;font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;margin-top:18px}
+.card h2{margin:0 0 6px;font-size:22px}.sub{color:var(--muted);margin:0 0 16px}
+label{display:block;font-weight:700;margin:14px 0 6px}
+input,select,textarea{width:100%;padding:12px;border:1px solid var(--line);border-radius:12px;font:inherit;background:#fff}
+textarea{min-height:84px;resize:vertical}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:640px){.grid{grid-template-columns:1fr}}
+.btn{display:inline-block;border:0;cursor:pointer;font:inherit;font-weight:800;border-radius:999px;padding:14px 26px;margin-top:18px;background:linear-gradient(90deg,var(--pink),var(--orange));color:#fff;font-size:17px}
+.btn.secondary{background:#fff;color:var(--purple);border:2px solid var(--purple2)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.offer{border:2px solid var(--line);border-radius:16px;padding:16px;margin-top:14px}
+.offer.egypt{border-color:var(--orange);background:#fffaf0}.offer.world{border-color:var(--purple2);background:#f7f1ff}
+.offer h3{margin:0}.big{font-size:24px;font-weight:900}
+.vs{text-align:center;font-weight:900;color:var(--pink);font-size:20px;margin:10px 0}
+.score{font-size:44px;font-weight:900;color:var(--purple2)}
+.locked{filter:blur(5px);user-select:none;pointer-events:none}
+.note{font-size:14px;color:var(--muted)}
+.err{color:var(--bad);font-weight:700}
+.actions{display:flex;flex-wrap:wrap;gap:10px}
+.golden{background:linear-gradient(135deg,#fff7e0,#ffe9a8);border:2px solid var(--orange);border-radius:16px;padding:16px;margin-top:14px;font-weight:800}
+footer{text-align:center;color:var(--muted);font-size:14px;margin-top:28px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+<h1>مجلس الشاركس 🦈<br>مصر ضد العالم</h1>
+<p>اعرض مشروعك قدام شاركس مصر وشاركس العالم، شوف مين هيزايد عليك، واتفاوض بنفسك: تقبل، تعمل كاونتر، ولا تمشي من غير صفقة؟</p>
+<img src="board.jpg" alt="مجلس الشاركس: شاركس مصر في المقدمة وشاركس العالم حواليهم">
+<div class="chips">
+<span class="chip">🇪🇬 أحمد طارق خليل</span><span class="chip">🇪🇬 أحمد السويدي</span><span class="chip">🇪🇬 محمد فاروق</span><span class="chip">🇪🇬 أيمن عباس</span><span class="chip">🇪🇬 عبدالله سلام</span>
+<span class="chip">🌍 أمريكا</span><span class="chip">🌍 الهند</span><span class="chip">🌍 بريطانيا</span><span class="chip">🌍 كندا</span><span class="chip">🌍 ألمانيا</span><span class="chip">🌍 أستراليا</span><span class="chip">🌍 المكسيك</span>
+</div>
+<p class="note" style="color:#e9def2">محاكاة تعليمية بأسلوب الشاركس، ليست عروض استثمار حقيقية، والشاركس لم يروا مشروعك فعليًا.</p>
+</header>
+
+<section class="card">
+<h2>🏆 تحدي أفضل بيتش كل شهر</h2>
+<p class="sub">أفضل عرض مشروع كل شهر يتعرض على صفحة KO Pixel وياخد <b>جلسة مراجعة وتجهيز مجانية</b> مع خالد: نراجع البيتش والتقييم وخطة الإطلاق. دي فرصة حقيقية للتجهيز، مش وعد باستثمار. دخولك التحدي بيكون برسالة الواتساب في آخر التجربة، وبموافقتك على عرض مشروعك لو كسبت.</p>
+</section>
+
+<section class="card" id="pitchCard">
+<h2>🎤 اعرض مشروعك</h2>
+<p class="sub">جاوب بصراحة، الشاركس بيكشفوا المبالغة بسرعة.</p>
+<form id="pitchForm">
+<div class="grid">
+<div><label>اسمك</label><input id="fName" required maxlength="60" placeholder="مثال: أحمد سامي"></div>
+<div><label>اسم المشروع</label><input id="fProject" required maxlength="80" placeholder="مثال: مطبخ سحابي للأكل الصحي"></div>
+<div><label>القطاع</label><select id="fSector">
+<option value="food">أغذية ومطاعم</option><option value="tech">تكنولوجيا وتطبيقات</option><option value="retail">تجارة وتجزئة</option>
+<option value="industry">صناعة وتصنيع</option><option value="services">خدمات</option><option value="health">صحة وتجميل</option>
+<option value="education">تعليم</option><option value="realestate">عقارات وإنشاءات</option><option value="other">قطاع تاني</option></select></div>
+<div><label>مرحلة المشروع</label><select id="fStage">
+<option value="idea">فكرة لسه ما باعتش</option><option value="early">بدأت أبيع</option><option value="operating">شغال وليه مبيعات ثابتة</option></select></div>
+</div>
+<label>مشروعك بيعمل إيه؟ ولمين؟</label>
+<textarea id="fDesc" required maxlength="500" placeholder="في سطرين: المنتج، العميل، والمشكلة اللي بيحلها"></textarea>
+<label>إيه اللي يميزك عن المنافسين؟</label>
+<textarea id="fDiff" maxlength="400" placeholder="ليه العميل يختارك انت؟"></textarea>
+<div class="grid">
+<div><label>مبيعات شهرية تقريبية (جنيه)</label><input id="fSales" type="number" min="0" step="any" placeholder="0 لو لسه فكرة"></div>
+<div><label>هامش الربح التقريبي %</label><input id="fMargin" type="number" min="0" max="95" step="any" placeholder="مثال: 30"></div>
+<div><label>طالب تمويل كام؟ (جنيه)</label><input id="fAsk" type="number" min="10000" step="any" required placeholder="مثال: 1000000"></div>
+<div><label>مقابل كام في المية من الشركة؟</label><input id="fEquity" type="number" min="1" max="80" step="any" required placeholder="مثال: 15"></div>
+</div>
+<label>هتصرف التمويل في إيه؟</label>
+<textarea id="fUse" maxlength="400" placeholder="مثال: معدات، تسويق، فريق مبيعات، توسع فرع"></textarea>
+<p class="err" id="formErr"></p>
+<button class="btn" type="submit">ادخل قدام الشاركس 🦈</button>
+</form>
+</section>
+
+<section class="card" id="resultCard" hidden>
+<h2>🔥 المزايدة بدأت</h2>
+<p class="sub" id="audienceLine"></p>
+<div class="score" id="scoreLine"></div>
+<p id="verdictLine"></p>
+<div id="goldenBox"></div>
+<div class="offer egypt" id="egyptOffer"></div>
+<div class="vs">⚔️ مصر ضد العالم ⚔️</div>
+<div class="offer world" id="worldOffer"></div>
+<p class="note">باقي عروض الشاركس وأسئلتهم الصعبة ومنطق التقييم الكامل في التقرير اللي بيوصلك واتساب.</p>
+<div class="locked" aria-hidden="true"><div class="offer"><h3>عرض شارك تالت مقفول</h3><p class="big">؟؟؟ جنيه مقابل ؟؟٪</p><p>شروط الصفقة وأسئلة الشاركس…</p></div></div>
+<h3>قرارك إيه؟ عندك كاونتر واحد بس، والطمع ممكن يضيّع العرض.</h3>
+<div class="actions">
+<button class="btn" id="acceptEgypt">أقبل عرض مصر 🇪🇬</button>
+<button class="btn" id="acceptWorld">أقبل عرض العالم 🌍</button>
+<button class="btn secondary" id="counterBtn">أعمل كاونتر مرة واحدة</button>
+<button class="btn secondary" id="walkBtn">أمشي من غير صفقة</button>
+</div>
+<p id="decisionLine" style="font-weight:800"></p>
+<div class="actions">
+<a class="btn" id="waBtn" target="_blank" rel="noopener">ابعت لي التقرير الكامل وادخل تحدي الشهر على واتساب</a>
+<button class="btn secondary" id="shareBtn">شارك نتيجتك وتحدى صاحبك</button>
+</div>
+<p class="note">بياناتك هتكون في رسالة الواتساب اللي انت بتأكد إرسالها، وتُستخدم لتجهيز تقريرك والتواصل معاك ودخول تحدي أفضل بيتش.</p>
+</section>
+
+<footer>KO Pixel — القاهرة، مصر 🇪🇬<br>محاكاة تعليمية بأسلوب شاركس مصر والعالم، ليست عروض استثمار حقيقية.</footer>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const fmt=n=>Math.round(n).toLocaleString('ar-EG');
+const egyptSharks=[
+ {name:'أحمد طارق خليل',fit:['industry','services','food'],style:'بيحب الأرقام والتشغيل، وبيسأل عن كل جنيه هيتصرف فين.'},
+ {name:'أحمد السويدي',fit:['industry','tech','education'],style:'بيفكر في الحجم والتصنيع والتوسع بره مصر.'},
+ {name:'محمد فاروق',fit:['retail','food','services'],style:'عينه على البراند وتجربة العميل وسرعة الانتشار.'},
+ {name:'أيمن عباس',fit:['food','health','realestate','services'],style:'بيزايد بقوة لو شاف نمو، وبيحب يدخل بدري.'},
+ {name:'عبدالله سلام',fit:['realestate','services','tech'],style:'بيسأل عن السوق الحقيقي وقدرة الفريق على التنفيذ.'}];
+const worldSharks=[
+ {name:'مارك كوبان',country:'أمريكا',fit:['tech','services'],style:'لو ما فهمش البيزنس في دقيقة، بيقول أنا بره.'},
+ {name:'باربرا كوركوران',country:'أمريكا',fit:['retail','food','health'],style:'بتشتري المؤسس قبل المنتج، وبتحب البراندات اللي تتباع.'},
+ {name:'كيفن أوليري',country:'أمريكا/كندا',fit:['tech','industry','retail'],style:'عايز فلوسه ترجع بسرعة، وبيكره التقييمات الخيالية.'},
+ {name:'أمان جوبتا',country:'الهند',fit:['retail','tech','health'],style:'ملك البراند والتسويق، بيسأل عن تكلفة اكتساب العميل.'},
+ {name:'ناميتا ثابار',country:'الهند',fit:['health','education','services'],style:'بتدقق في الأرقام والحوكمة قبل الحماس.'},
+ {name:'بيتر جونز',country:'بريطانيا',fit:['tech','retail'],style:'بيحب الاختراعات اللي ليها سوق ضخم واضح.'},
+ {name:'ديبورا ميدن',country:'بريطانيا',fit:['services','food','retail'],style:'بتسأل: هتكسب منين بالظبط؟ وكل قد إيه؟'},
+ {name:'أرلين ديكنسون',country:'كندا',fit:['services','retail','food'],style:'عينها على التسويق والقصة اللي تبيع.'},
+ {name:'يوديت ويليامز',country:'ألمانيا',fit:['health','retail','services'],style:'بتحب المنتجات اللي بتتباع أونلاين وتكبر بسرعة.'},
+ {name:'جانين أليس',country:'أستراليا',fit:['food','health','retail'],style:'بتسأل عن الولاء: العميل بيرجع يشتري تاني؟'},
+ {name:'ماركوس دانتوس',country:'المكسيك',fit:['tech','services','education'],style:'بيحب النماذج اللي تتكرر في بلاد تانية.'}];
+let state=null;
+function pick(pool,sector,seed){const fit=pool.filter(s=>s.fit.includes(sector));const list=fit.length?fit:pool;return list[Math.abs(seed)%list.length];}
+$('pitchForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ const ask=+$('fAsk').value,equity=+$('fEquity').value,sales=+$('fSales').value||0,margin=+$('fMargin').value||0;
+ if(!(ask>0&&equity>0&&equity<100)){$('formErr').textContent='راجع مبلغ التمويل والنسبة المعروضة.';return;}
+ $('formErr').textContent='';
+ const stage=$('fStage').value,sector=$('fSector').value;
+ const descLen=$('fDesc').value.trim().length,diffLen=$('fDiff').value.trim().length,useLen=$('fUse').value.trim().length;
+ let score=35;
+ if(stage==='early')score+=12; if(stage==='operating')score+=22;
+ if(sales>0)score+=Math.min(18,Math.log10(sales)*4);
+ if(margin>=15)score+=8; if(margin>=35)score+=6;
+ if(descLen>80)score+=6; if(diffLen>40)score+=6; if(useLen>40)score+=5;
+ const impliedValuation=ask/(equity/100);
+ const annualSales=sales*12;
+ let sanity=1;
+ if(stage!=='idea'&&annualSales>0){const ratio=impliedValuation/Math.max(annualSales,1); if(ratio>6){score-=14;sanity=0.55;}else if(ratio>3.5){score-=7;sanity=0.8;}else if(ratio<1.2){score+=5;sanity=1.1;}}
+ if(stage==='idea'&&impliedValuation>20000000){score-=10;sanity=0.6;}
+ score=Math.max(5,Math.min(97,Math.round(score)));
+ const fairValuation=Math.round(impliedValuation*sanity*(0.65+score/200));
+ const seed=($('fProject').value+$('fName').value).split('').reduce((a,c)=>a+c.charCodeAt(0),0);
+ const eg=pick(egyptSharks,sector,seed),wo=pick(worldSharks,sector,seed+3);
+ const egEquity=Math.min(65,Math.max(equity+4,Math.round(ask/Math.max(fairValuation,1)*100)));
+ const egAmount=Math.round(ask*(score>=70?1:score>=50?0.85:0.65)/10000)*10000;
+ const woAmount=Math.round(egAmount*1.15/10000)*10000;
+ const woEquity=Math.max(equity+2,egEquity-3);
+ const audience=Math.max(8,Math.min(96,Math.round(score*0.9+(diffLen>40?6:0))));
+ const percentile=Math.max(3,Math.min(98,Math.round(score*1.02)));
+ state={score,eg,wo,egAmount,egEquity,woAmount,woEquity,audience,percentile,fairValuation,impliedValuation,decision:'لسه ما قررش',counterUsed:false};
+ $('resultCard').hidden=false;
+ $('audienceLine').textContent=`جمهور افتراضي من 1000 شخص: ${audience}٪ مهتمين بمشروعك، وانت في أفضل ${100-percentile+1}٪ من اللي دخلوا المجلس.`;
+ $('scoreLine').textContent=score+'/100 جاهزية للاستثمار';
+ $('verdictLine').innerHTML=score>=75?'🔥 الشاركس اتخانقوا عليك. تقييمك المطلوب قريب من اللي السوق ممكن يدفعه.':score>=55?'👀 فيه اهتمام حقيقي، بس الشاركس شايفين مخاطرة وبيخصموها من تقييمك.':score>=40?'🧊 الاهتمام ضعيف: العروض جت بشروط قاسية، أو الشاركس شايفين التقييم عالي على المرحلة دي.':'🚪 أغلب الشاركس قالوا «أنا بره». العرض اللي تحت ده فرصة تعلم، مش صفقة تفرح بيها.';
+ $('goldenBox').innerHTML=score>=85?'<div class="golden">🌟 عرض ذهبي نادر: مشروعك من القلة اللي الشاركس بيتنافسوا عليها بجد. تفاصيله الكاملة في تقرير الواتساب.</div>':'';
+ renderOffers();
+ $('decisionLine').textContent='';
+ updateWa();
+ $('resultCard').scrollIntoView({behavior:'smooth'});
+});
+function renderOffers(){
+ const s=state;
+ $('egyptOffer').innerHTML=`<h3>🇪🇬 ${s.eg.name} — مصر</h3><p class="big">${fmt(s.egAmount)} جنيه مقابل ${s.egEquity}٪</p><p>${s.eg.style}</p><p class="note">«أنا داخل، بس النسبة دي على قد المخاطرة اللي شايفها دلوقتي.»</p>`;
+ $('worldOffer').innerHTML=`<h3>🌍 ${s.wo.name} — ${s.wo.country}</h3><p class="big">${fmt(s.woAmount)} جنيه مقابل ${s.woEquity}٪</p><p>${s.wo.style}</p><p class="note">«هزود على عرض مصر، بس عايز أشوف خطة توسع بره السوق المحلي.»</p>`;
+}
+function decide(text){state.decision=text;$('decisionLine').textContent=text;updateWa();}
+$('acceptEgypt').onclick=()=>decide(`✅ صفقة مع مصر: قبلت عرض ${state.eg.name} — ${fmt(state.egAmount)} جنيه مقابل ${state.egEquity}٪.`);
+$('acceptWorld').onclick=()=>decide(`✅ صفقة مع العالم: قبلت عرض ${state.wo.name} (${state.wo.country}) — ${fmt(state.woAmount)} جنيه مقابل ${state.woEquity}٪.`);
+$('walkBtn').onclick=()=>decide('🚪 مشيت من غير صفقة. الشاركس احترموا ثقتك، بس التقرير هيقولك كان ممكن تكسب إيه لو اتفاوضت صح.');
+$('counterBtn').onclick=()=>{
+ if(state.counterUsed)return; state.counterUsed=true; $('counterBtn').disabled=true;
+ if(state.score>=62){state.egEquity=Math.max(5,state.egEquity-3);state.woAmount=Math.round(state.woAmount*1.08/10000)*10000;renderOffers();
+  decide('🔥 الكاونتر نجح: مصر نزلت النسبة، والعالم زود المبلغ. المزايدة ولعت، اختار عرضك دلوقتي.');}
+ else{state.woAmount=0;$('worldOffer').innerHTML=`<h3>🌍 ${state.wo.name} — ${state.wo.country}</h3><p class="big">أنا بره 🚪</p><p>الكاونتر كان أطمع من اللي الأرقام تستحمله، فانسحب. عرض مصر لسه على الترابيزة… لحد ما يختفي.</p>`;
+  decide('😬 الكاونتر خوّف شارك العالم وانسحب. عرض مصر هو فرصتك الأخيرة.');}
+};
+function updateWa(){
+ const s=state; if(!s)return;
+ const lines=['أهلًا KO Pixel، دخلت مجلس الشاركس وعايز التقرير الكامل وأدخل تحدي أفضل بيتش الشهر.','',
+ 'الاسم: '+$('fName').value,'المشروع: '+$('fProject').value,
+ 'القطاع: '+$('fSector').selectedOptions[0].text,'المرحلة: '+$('fStage').selectedOptions[0].text,
+ 'وصف المشروع: '+$('fDesc').value,'التميز عن المنافسين: '+($('fDiff').value||'—'),
+ 'مبيعات شهرية: '+($('fSales').value||0)+' جنيه','هامش الربح: '+($('fMargin').value||'—')+'٪',
+ 'طالب: '+fmt(+$('fAsk').value)+' جنيه مقابل '+$('fEquity').value+'٪',
+ 'هيصرف التمويل في: '+($('fUse').value||'—'),'',
+ 'نتيجة المحاكاة: جاهزية '+s.score+'/100، جمهور مهتم '+s.audience+'٪',
+ 'عرض مصر: '+s.eg.name+' — '+fmt(s.egAmount)+' جنيه مقابل '+s.egEquity+'٪',
+ 'عرض العالم: '+s.wo.name+' ('+s.wo.country+') — '+(s.woAmount?fmt(s.woAmount)+' جنيه مقابل '+s.woEquity+'٪':'انسحب'),
+ 'قراري: '+s.decision,'',
+ 'ابعتوا لي التقرير الكامل PDF: كل عروض الشاركس، منطق التقييم، أسئلتهم الصعبة، خطة التجهيز للاستثمار، ودراسة السوق الحقيقية.'];
+ $('waBtn').href='https://wa.me/201101032104?text='+encodeURIComponent(lines.join('\n'));
+}
+$('shareBtn').onclick=async()=>{
+ const s=state;const text=`دخلت مجلس الشاركس 🦈 مصر ضد العالم، وخدت ${s.score}/100 جاهزية للاستثمار. عرض مصر من ${s.eg.name} وعرض العالم من ${s.wo.name}. تقدر تعمل أحسن مني؟`;
+ if(navigator.share){try{await navigator.share({title:'مجلس الشاركس',text,url:location.href});}catch(e){}}
+ else{await navigator.clipboard.writeText(text+' '+location.href);$('shareBtn').textContent='اتنسخ، ابعته لصاحبك ✅';}
+};
+</script>
+</body>
+</html>
